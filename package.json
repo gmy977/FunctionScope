@@ -1,0 +1,6 @@
+{
+  "name":"functionscope-viewer",
+  "private":true,
+  "scripts":{"build":"esbuild viewer.js --bundle --minify --outfile=viewer.min.js --legal-comments=inline"},
+  "devDependencies":{"three":"0.180.0","lucide":"0.544.0","esbuild":"0.25.10"}
+}

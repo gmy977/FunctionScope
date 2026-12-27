@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+node_modules/
+*.zip
+*.csv
+*.html
+!demo.html
+!report.html
+!scope.html
+!viewer.html
+.DS_Store
